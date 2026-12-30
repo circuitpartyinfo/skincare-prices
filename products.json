@@ -1,0 +1,19 @@
+{
+  "stores": {
+    "Lancome.com": {"search": "Lancome.com", "names": ["lancome", "lancomeusa", "lancomecom", "lancomeusacom"], "domains": ["lancome-usa.com"]},
+    "Sephora": {"search": "Sephora", "names": ["sephora", "sephoracom"], "domains": ["sephora.com"]},
+    "Ulta Beauty": {"search": "Ulta", "names": ["ulta", "ultabeauty", "ultacom"], "domains": ["ulta.com"]},
+    "Macy's": {"search": "Macy's", "names": ["macys", "macyscom"], "domains": ["macys.com"]},
+    "Nordstrom": {"search": "Nordstrom", "names": ["nordstrom", "nordstromcom"], "domains": ["nordstrom.com"]}
+  },
+  "products": [
+    {"id": "genifique", "name": "Génifique Ultimate Recovery Serum", "regular_prices": {"0.67": 65, "1": 89, "1.7": 135, "3.9": 260}, "must_have": ["genifique", "ultimate"], "must_not": ["eye", "cream"]},
+    {"id": "triple", "name": "Rénergie H.C.F. Triple Serum", "regular_prices": {"0.68": 77, "1.7": 150}, "must_have": ["renergie", "triple"], "must_not": ["eye", "retinol", "c.r.x"]},
+    {"id": "lift", "name": "Rénergie Lift Multi-Action Day Cream SPF 15", "regular_prices": {"1.7": 140, "2.6": 180}, "must_have": ["lift", "multi", "15"], "must_not": ["eye", "night", "ultra"]},
+    {"id": "absolue", "name": "Absolue Longevity Soft Cream", "regular_prices": {"1": 170, "2": 285}, "must_have": ["absolue", "soft"], "must_not": ["eye", "rich"]},
+    {"id": "hydra", "name": "Hydra Zen Gel Cream", "regular_prices": {"1": 35, "1.7": 60}, "must_have": ["hydra", "zen", "gel"], "must_not": ["eye"]},
+    {"id": "bifacil", "name": "Bi-Facil Double-Action Eye Makeup Remover", "regular_prices": {"4.2": 36, "6.7": 52, "13.5": 75}, "must_have": ["facil"], "must_not": ["visage"]},
+    {"id": "radiance", "name": "Crème Radiance Cream-to-Foam Cleanser", "regular_prices": {"4.2": 39}, "must_have": ["creme", "radiance"], "must_not": []},
+    {"id": "tonique", "name": "Tonique Confort Hydrating Toner", "regular_prices": {"6.7": 42, "13.5": 62}, "must_have": ["tonique", "confort"], "must_not": ["mousse"]}
+  ]
+}

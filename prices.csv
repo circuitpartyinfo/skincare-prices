@@ -1,0 +1,447 @@
+﻿day,product,size,store,price,regular,shipping,free_over,status,reason,title,checked_at
+2026-12-29,absolue,,Lancome.com,60.0,60.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,73.0,73.0,,100.0,skipped,different item,Rénergie C.R.x. Triple Serum Retinol 20ml,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,64.4,64.4,,100.0,skipped,different item,Lancôme Rénergie H.C.F. Triple Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,86.0,86.0,,100.0,skipped,different item,Lancôme Rénergie H.c.f. Triple Serum Face & Eye Duo,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,65.0,65.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Lancome.com,112.0,112.0,0.0,,skipped,different item,Lancôme Lancome Absolue Md Intercept Cream & Serum Skincare Gift Set,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,,Lancome.com,110.0,110.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Reset Face Cream,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,,Lancome.com,295.0,295.0,0.0,,skipped,different item,Lancome Absolue Premium Bx Night Cream,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Lancome.com,155.0,155.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Reset Face Cream,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Lancome.com,110.0,110.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Reset Face Cream,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Lancome.com,242.0,242.0,0.0,,skipped,no tracked size has a regular price of $242,Lancome Absolue Longevity Soft Cream,2026-12-30T00:06:09+00:00
+2026-12-29,absolue,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Macy's,41.6,52.0,,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Macy's,236.0,295.0,0.0,,skipped,different item,Lancome Absolue Premium Bx Night Cream,2026-12-29T23:56:54+00:00
+2026-12-29,absolue,,Macy's,128.0,160.0,0.0,,skipped,different item,Lancôme Lancome Absolue Md Intercept Cream & Serum Skincare Gift Set,2026-12-29T23:56:54+00:00
+2026-12-29,absolue,,Macy's,124.0,155.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Reset Face Cream,2026-12-29T23:56:54+00:00
+2026-12-29,absolue,,Macy's,240.0,240.0,0.0,,skipped,different item,Lancome 2-Piece Absolue Longevity Md Intercept Duo Set,2026-12-29T23:56:54+00:00
+2026-12-29,absolue,,Macy's,236.0,295.0,0.0,,skipped,different item,Lancome Absolue Premium Bx Night Cream,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,,Macy's,124.0,155.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Anticipate Early Age Face Cream,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,,Macy's,236.0,295.0,0.0,,skipped,different item,Lancome Absolue Premium Bx Day Cream SPF 15,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,,Macy's,193.6,242.0,0.0,,skipped,no tracked size has a regular price of $242,Lancome Absolue Longevity Soft Cream,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,,Macy's,128.0,160.0,0.0,,skipped,different item,Lancôme Lancome Absolue Md Intercept Cream & Serum Skincare Gift Set,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Nordstrom,36.0,36.0,0.0,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Nordstrom,60.0,60.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Nordstrom,160.0,160.0,0.0,,skipped,different item,Lancôme Génifique Ultimate Recovery Serum $260 Value at Nordstrom,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Nordstrom,199.0,199.0,0.0,,skipped,different item,Lancôme Lancome Absolue Skincare Gift Set,2026-12-29T23:56:54+00:00
+2026-12-29,absolue,,Nordstrom,135.0,135.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Intercept Cream,2026-12-29T23:56:54+00:00
+2026-12-29,absolue,,Nordstrom,155.0,155.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Intercept Cream,2026-12-29T23:56:54+00:00
+2026-12-29,absolue,,Nordstrom,291.0,291.0,0.0,,skipped,different item,Lancome 4-Piece Absolue Skincare Collection Gift Set,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,,Nordstrom,199.0,199.0,0.0,,skipped,different item,Lancôme Lancome Absolue Skincare Gift Set,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,,Nordstrom,110.0,110.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Intercept Cream,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,,Nordstrom,135.0,135.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Intercept Cream,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,,Nordstrom,291.0,291.0,0.0,,skipped,different item,Lancome 4-Piece Absolue Skincare Collection Gift Set,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Nordstrom,199.0,199.0,0.0,,skipped,different item,Lancôme Lancome Absolue Skincare Gift Set,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Nordstrom,155.0,155.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Anticipate Early Age Face Cream,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Nordstrom,280.0,280.0,0.0,,skipped,different item,Lancôme Lancome Absolue Rich Cream,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Nordstrom,110.0,110.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Intercept Cream,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Nordstrom,135.0,135.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Intercept Cream,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Nordstrom,155.0,155.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Intercept Cream,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Nordstrom,242.0,242.0,0.0,,skipped,no tracked size has a regular price of $242,Lancome Absolue Longevity Soft Cream,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Nordstrom,295.0,295.0,0.0,,skipped,different item,Lancome Absolue Premium Bx Day Cream SPF 15,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,,Nordstrom,199.0,199.0,0.0,,skipped,different item,Lancôme Lancome Absolue Skincare Gift Set,2026-12-30T00:06:46+00:00
+2026-12-29,absolue,,Nordstrom,295.0,295.0,0.0,,skipped,different item,Lancome Absolue Premium Bx Night Cream,2026-12-30T00:06:46+00:00
+2026-12-29,absolue,,Nordstrom,242.0,242.0,0.0,,skipped,no tracked size has a regular price of $242,Lancome Absolue Longevity Soft Cream,2026-12-30T00:06:46+00:00
+2026-12-29,absolue,,Sephora,135.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Sephora,155.0,155.0,0.0,,skipped,different item,Lancôme Lancome Absolue Longevity MD Anticipate Early Age Face Cream,2026-12-30T00:06:46+00:00
+2026-12-29,absolue,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Ulta Beauty,49.0,49.0,,,skipped,different item,Lancome Tonique Confort Hydrating Toner & Crème Mousse Confort Foaming Cleanser 2 Piece Set,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,,Ulta Beauty,242.0,242.0,0.0,,skipped,no tracked size has a regular price of $242,Lancome Absolue Longevity Soft Cream,2026-12-29T23:56:54+00:00
+2026-12-29,absolue,1,Macy's,136.0,170.0,0.0,,ok,,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,1,Macy's,136.0,170.0,0.0,,ok,,Lancome Absolue Longevity Soft Cream,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,1,Nordstrom,170.0,170.0,0.0,,ok,,Lancome Absolue Longevity Soft Cream,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,1,Ulta Beauty,170.0,170.0,0.0,,ok,,Lancome Absolue Longevity Soft Cream,2026-12-29T23:56:54+00:00
+2026-12-29,absolue,2,Lancome.com,285.0,285.0,0.0,,ok,,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,absolue,2,Lancome.com,285.0,285.0,0.0,,ok,,Lancome Absolue Longevity Soft Cream,2026-12-29T23:56:56+00:00
+2026-12-29,absolue,2,Macy's,228.0,285.0,0.0,,ok,,Lancome Absolue Longevity Soft Cream,2026-12-29T23:56:55+00:00
+2026-12-29,absolue,2,Ulta Beauty,285.0,285.0,0.0,,ok,,Lancome Absolue Longevity Soft Cream,2026-12-29T23:56:54+00:00
+2026-12-29,bifacil,,Lancome.com,60.0,60.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,73.0,73.0,,100.0,skipped,different item,Rénergie C.R.x. Triple Serum Retinol 20ml,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,64.4,64.4,,100.0,skipped,different item,Lancôme Rénergie H.C.F. Triple Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,86.0,86.0,,100.0,skipped,different item,Lancôme Rénergie H.c.f. Triple Serum Face & Eye Duo,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,285.0,285.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,65.0,65.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Macy's,136.0,170.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Nordstrom,60.0,60.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Nordstrom,160.0,160.0,0.0,,skipped,different item,Lancôme Génifique Ultimate Recovery Serum $260 Value at Nordstrom,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Sephora,135.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Ulta Beauty,49.0,49.0,,,skipped,different item,Lancome Tonique Confort Hydrating Toner & Crème Mousse Confort Foaming Cleanser 2 Piece Set,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,13.5,Macy's,60.0,75.0,0.0,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:56:07+00:00
+2026-12-29,bifacil,13.5,Nordstrom,75.0,75.0,0.0,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-30T00:06:47+00:00
+2026-12-29,bifacil,13.5,Nordstrom,75.0,75.0,0.0,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-30T00:16:50+00:00
+2026-12-29,bifacil,4.2,Lancome.com,36.0,36.0,,100.0,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,4.2,Lancome.com,36.0,36.0,,100.0,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,4.2,Macy's,28.8,36.0,,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:56:07+00:00
+2026-12-29,bifacil,4.2,Nordstrom,36.0,36.0,0.0,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,4.2,Nordstrom,36.0,36.0,0.0,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-30T00:06:47+00:00
+2026-12-29,bifacil,4.2,Nordstrom,36.0,36.0,0.0,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-30T00:16:50+00:00
+2026-12-29,bifacil,4.2,Sephora,28.8,36.0,,50.0,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-30T00:07:21+00:00
+2026-12-29,bifacil,4.2,Ulta Beauty,36.0,36.0,0.0,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-30T00:06:47+00:00
+2026-12-29,bifacil,6.7,Macy's,41.6,52.0,,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,bifacil,6.7,Macy's,41.6,52.0,,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:56:07+00:00
+2026-12-29,bifacil,6.7,Nordstrom,52.0,52.0,0.0,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-30T00:16:50+00:00
+2026-12-29,bifacil,6.7,Sephora,52.0,52.0,0.0,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-30T00:07:21+00:00
+2026-12-29,bifacil,6.7,Ulta Beauty,52.0,52.0,0.0,,ok,,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-30T00:06:47+00:00
+2026-12-29,genifique,,Lancome.com,60.0,60.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,73.0,73.0,,100.0,skipped,different item,Rénergie C.R.x. Triple Serum Retinol 20ml,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,64.4,64.4,,100.0,skipped,different item,Lancôme Rénergie H.C.F. Triple Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,86.0,86.0,,100.0,skipped,different item,Lancôme Rénergie H.c.f. Triple Serum Face & Eye Duo,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,285.0,285.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Lancome.com,99.0,99.0,,100.0,skipped,different item,Lancôme Advanced Génifique Face Serum Duo,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,,Lancome.com,99.0,99.0,,100.0,skipped,different item,Lancôme Advanced Génifique Face Serum Duo,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-30T00:06:45+00:00
+2026-12-29,genifique,,Macy's,136.0,170.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Macy's,41.6,52.0,,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Macy's,109.6,137.0,0.0,,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Nordstrom,36.0,36.0,0.0,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Nordstrom,60.0,60.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Nordstrom,160.0,160.0,0.0,,skipped,different item,Lancôme Génifique Ultimate Recovery Serum $260 Value at Nordstrom,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Nordstrom,160.0,160.0,0.0,,skipped,different item,Lancôme Génifique Ultimate Recovery Serum $260 Value at Nordstrom,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,,Nordstrom,137.0,137.0,0.0,,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,,Nordstrom,160.0,160.0,0.0,,skipped,different item,Lancôme Génifique Ultimate Recovery Serum $260 Value at Nordstrom,2026-12-30T00:06:44+00:00
+2026-12-29,genifique,,Nordstrom,160.0,160.0,0.0,,skipped,different item,Lancôme Génifique Ultimate Recovery Serum $260 Value at Nordstrom,2026-12-30T00:06:45+00:00
+2026-12-29,genifique,,Nordstrom,137.0,137.0,0.0,,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-30T00:06:45+00:00
+2026-12-29,genifique,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Ulta Beauty,49.0,49.0,,,skipped,different item,Lancome Tonique Confort Hydrating Toner & Crème Mousse Confort Foaming Cleanser 2 Piece Set,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-30T00:06:44+00:00
+2026-12-29,genifique,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-30T00:06:45+00:00
+2026-12-29,genifique,,Ulta Beauty,137.0,137.0,0.0,,skipped,different item,Lancôme Genifique Ultimate Serum Mother's Day Skincare Gift Set,2026-12-30T00:06:45+00:00
+2026-12-29,genifique,0.67,Lancome.com,65.0,65.0,,100.0,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,0.67,Macy's,52.0,65.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,0.67,Nordstrom,65.0,65.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-30T00:06:45+00:00
+2026-12-29,genifique,0.67,Sephora,65.0,65.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-30T00:06:44+00:00
+2026-12-29,genifique,1,Lancome.com,89.0,89.0,,100.0,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,1,Lancome.com,89.0,89.0,,100.0,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,1,Lancome.com,89.0,89.0,,100.0,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:57:37+00:00
+2026-12-29,genifique,1,Macy's,71.2,89.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,1,Nordstrom,89.0,89.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-30T00:06:45+00:00
+2026-12-29,genifique,1,Sephora,89.0,89.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-30T00:06:44+00:00
+2026-12-29,genifique,1,Ulta Beauty,89.0,89.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,1.7,Macy's,108.0,135.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,1.7,Macy's,108.0,135.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,1.7,Macy's,108.0,135.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,1.7,Nordstrom,135.0,135.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,1.7,Nordstrom,135.0,135.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-30T00:06:45+00:00
+2026-12-29,genifique,1.7,Sephora,135.0,135.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,genifique,1.7,Sephora,135.0,135.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:57:37+00:00
+2026-12-29,genifique,1.7,Sephora,135.0,135.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-30T00:06:44+00:00
+2026-12-29,genifique,3.9,Lancome.com,260.0,260.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,3.9,Macy's,208.0,260.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-29T23:56:44+00:00
+2026-12-29,genifique,3.9,Nordstrom,260.0,260.0,0.0,,ok,,Lancome Genifique Serum Ultimate,2026-12-30T00:06:45+00:00
+2026-12-29,hydra,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,73.0,73.0,,100.0,skipped,different item,Rénergie C.R.x. Triple Serum Retinol 20ml,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,64.4,64.4,,100.0,skipped,different item,Lancôme Rénergie H.C.F. Triple Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,86.0,86.0,,100.0,skipped,different item,Lancôme Rénergie H.c.f. Triple Serum Face & Eye Duo,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,285.0,285.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,65.0,65.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:56:57+00:00
+2026-12-29,hydra,,Lancome.com,60.0,60.0,,100.0,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:56:57+00:00
+2026-12-29,hydra,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:56:57+00:00
+2026-12-29,hydra,,Lancome.com,55.0,55.0,,100.0,skipped,different item,Lancome Hydra Zen Anti Stress Glow Liquid Moisturizer 50ml,2026-12-29T23:56:57+00:00
+2026-12-29,hydra,,Lancome.com,41.3,41.3,,100.0,skipped,different item,Lancôme Essential Care Regimen Clarifique & Hydra Zen Gift Set,2026-12-29T23:56:58+00:00
+2026-12-29,hydra,,Lancome.com,55.0,55.0,,100.0,skipped,different item,Lancome Hydra Zen Anti Stress Glow Liquid Moisturizer 50ml,2026-12-29T23:56:59+00:00
+2026-12-29,hydra,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Macy's,136.0,170.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Macy's,41.6,52.0,,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Nordstrom,36.0,36.0,0.0,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Nordstrom,160.0,160.0,0.0,,skipped,different item,Lancôme Génifique Ultimate Recovery Serum $260 Value at Nordstrom,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:56:04+00:00
+2026-12-29,hydra,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:56:57+00:00
+2026-12-29,hydra,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:56:57+00:00
+2026-12-29,hydra,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:56:58+00:00
+2026-12-29,hydra,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:56:59+00:00
+2026-12-29,hydra,,Sephora,135.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Ulta Beauty,49.0,49.0,,,skipped,different item,Lancome Tonique Confort Hydrating Toner & Crème Mousse Confort Foaming Cleanser 2 Piece Set,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,,Ulta Beauty,55.0,55.0,0.0,,skipped,different item,Lancome Hydra Zen Anti Stress Glow Liquid Moisturizer 50ml,2026-12-29T23:56:04+00:00
+2026-12-29,hydra,,Ulta Beauty,35.0,35.0,0.0,,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:56:04+00:00
+2026-12-29,hydra,,Ulta Beauty,35.0,35.0,0.0,,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:56:58+00:00
+2026-12-29,hydra,,Ulta Beauty,35.0,35.0,0.0,,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:56:59+00:00
+2026-12-29,hydra,1,Lancome.com,35.0,35.0,,100.0,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,1,Lancome.com,35.0,35.0,,100.0,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,1,Lancome.com,35.0,35.0,,100.0,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:56:57+00:00
+2026-12-29,hydra,1,Lancome.com,35.0,35.0,,100.0,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:56:59+00:00
+2026-12-29,hydra,1,Macy's,28.0,35.0,,,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:56:04+00:00
+2026-12-29,hydra,1,Macy's,28.0,35.0,,,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:56:58+00:00
+2026-12-29,hydra,1,Nordstrom,35.0,35.0,0.0,,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:56:57+00:00
+2026-12-29,hydra,1.7,Lancome.com,60.0,60.0,,100.0,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,1.7,Macy's,48.0,60.0,,,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:56:58+00:00
+2026-12-29,hydra,1.7,Nordstrom,60.0,60.0,0.0,,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,hydra,1.7,Nordstrom,60.0,60.0,0.0,,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:56:57+00:00
+2026-12-29,hydra,1.7,Nordstrom,60.0,60.0,0.0,,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:56:57+00:00
+2026-12-29,hydra,1.7,Nordstrom,60.0,60.0,0.0,,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:56:59+00:00
+2026-12-29,hydra,1.7,Ulta Beauty,60.0,60.0,0.0,,ok,,Lancôme Hydra Zen Gel Cream,2026-12-29T23:56:04+00:00
+2026-12-29,lift,,Lancome.com,60.0,60.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,73.0,73.0,,100.0,skipped,different item,Rénergie C.R.x. Triple Serum Retinol 20ml,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,64.4,64.4,,100.0,skipped,different item,Lancôme Rénergie H.C.F. Triple Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,86.0,86.0,,100.0,skipped,different item,Lancôme Rénergie H.c.f. Triple Serum Face & Eye Duo,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,285.0,285.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,65.0,65.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Lancome.com,205.0,205.0,0.0,,skipped,different item,Lancome 2-Piece Renergie Collagen Cream & H.c.f. Triple Serum Set,2026-12-29T23:56:50+00:00
+2026-12-29,lift,,Lancome.com,205.0,205.0,0.0,,skipped,different item,Lancome 2-Piece Renergie Collagen Cream & H.c.f. Triple Serum Set,2026-12-29T23:56:52+00:00
+2026-12-29,lift,,Lancome.com,205.0,205.0,0.0,,skipped,different item,Lancome 2-Piece Renergie Collagen Cream & H.c.f. Triple Serum Set,2026-12-29T23:56:53+00:00
+2026-12-29,lift,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancôme Lancome Renergie Lift-Xtend Cream,2026-12-29T23:56:53+00:00
+2026-12-29,lift,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Macy's,136.0,170.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Macy's,41.6,52.0,,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Macy's,145.6,182.0,0.0,,skipped,different item,Lancôme Lancome H.P.N. 300-Peptide Cream Spf 25,2026-12-29T23:56:51+00:00
+2026-12-29,lift,,Macy's,112.0,140.0,0.0,,skipped,different item,Lancôme Lancome Renergie Lift Multi Action Night Cream,2026-12-29T23:56:52+00:00
+2026-12-29,lift,,Macy's,145.6,182.0,0.0,,skipped,different item,Lancôme Lancome H.P.N. 300-Peptide Cream Spf 25,2026-12-29T23:56:53+00:00
+2026-12-29,lift,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Nordstrom,36.0,36.0,0.0,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Nordstrom,60.0,60.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Nordstrom,160.0,160.0,0.0,,skipped,different item,Lancôme Génifique Ultimate Recovery Serum $260 Value at Nordstrom,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Nordstrom,135.0,135.0,0.0,,skipped,different item,Lancôme 2-pack Renergie Lift Multi Action Night Cream,2026-12-29T23:55:59+00:00
+2026-12-29,lift,,Nordstrom,135.0,135.0,0.0,,skipped,different item,Lancôme 2-pack Renergie Lift Multi Action Night Cream,2026-12-29T23:56:50+00:00
+2026-12-29,lift,,Nordstrom,135.0,135.0,0.0,,skipped,different item,Lancôme 2-pack Renergie Lift Multi Action Night Cream,2026-12-29T23:56:51+00:00
+2026-12-29,lift,,Nordstrom,135.0,135.0,0.0,,skipped,different item,Lancôme 2-pack Renergie Lift Multi Action Night Cream,2026-12-29T23:56:52+00:00
+2026-12-29,lift,,Nordstrom,135.0,135.0,0.0,,skipped,different item,Lancôme 2-pack Renergie Lift Multi Action Night Cream,2026-12-29T23:56:53+00:00
+2026-12-29,lift,,Nordstrom,140.0,140.0,0.0,,skipped,different item,Lancôme Lancome Renergie Lift Multi Action Night Cream,2026-12-29T23:56:53+00:00
+2026-12-29,lift,,Sephora,135.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Ulta Beauty,49.0,49.0,,,skipped,different item,Lancome Tonique Confort Hydrating Toner & Crème Mousse Confort Foaming Cleanser 2 Piece Set,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,lift,,Ulta Beauty,140.0,140.0,0.0,,skipped,different item,Lancôme Lancome Renergie Lift-Xtend Cream,2026-12-29T23:56:51+00:00
+2026-12-29,lift,1.7,Lancome.com,140.0,140.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,lift,1.7,Lancome.com,140.0,140.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,lift,1.7,Lancome.com,140.0,140.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:56:50+00:00
+2026-12-29,lift,1.7,Lancome.com,140.0,140.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:56:53+00:00
+2026-12-29,lift,1.7,Macy's,112.0,140.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:56:52+00:00
+2026-12-29,lift,1.7,Ulta Beauty,140.0,140.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:56:51+00:00
+2026-12-29,lift,2.6,Lancome.com,180.0,180.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,lift,2.6,Lancome.com,180.0,180.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,lift,2.6,Lancome.com,180.0,180.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:56:50+00:00
+2026-12-29,lift,2.6,Macy's,144.0,180.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:56:51+00:00
+2026-12-29,lift,2.6,Macy's,144.0,180.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:56:52+00:00
+2026-12-29,lift,2.6,Macy's,144.0,180.0,0.0,,ok,,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:56:53+00:00
+2026-12-29,radiance,,Lancome.com,60.0,60.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,73.0,73.0,,100.0,skipped,different item,Rénergie C.R.x. Triple Serum Retinol 20ml,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,64.4,64.4,,100.0,skipped,different item,Lancôme Rénergie H.C.F. Triple Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,86.0,86.0,,100.0,skipped,different item,Lancôme Rénergie H.c.f. Triple Serum Face & Eye Duo,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,285.0,285.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,65.0,65.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Macy's,136.0,170.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Macy's,41.6,52.0,,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Nordstrom,36.0,36.0,0.0,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Nordstrom,60.0,60.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Nordstrom,160.0,160.0,0.0,,skipped,different item,Lancôme Génifique Ultimate Recovery Serum $260 Value at Nordstrom,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Sephora,135.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Ulta Beauty,49.0,49.0,,,skipped,different item,Lancome Tonique Confort Hydrating Toner & Crème Mousse Confort Foaming Cleanser 2 Piece Set,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,4.2,Lancome.com,39.0,39.0,,100.0,ok,,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,4.2,Lancome.com,39.0,39.0,,100.0,ok,,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,radiance,4.2,Lancome.com,39.0,39.0,,100.0,ok,,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-30T00:06:48+00:00
+2026-12-29,radiance,4.2,Macy's,31.2,39.0,,,ok,,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:57:03+00:00
+2026-12-29,radiance,4.2,Nordstrom,39.0,39.0,0.0,,ok,,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:57:04+00:00
+2026-12-29,radiance,4.2,Ulta Beauty,39.0,39.0,0.0,,ok,,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:57:02+00:00
+2026-12-29,tonique,,Lancome.com,60.0,60.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,73.0,73.0,,100.0,skipped,different item,Rénergie C.R.x. Triple Serum Retinol 20ml,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,64.4,64.4,,100.0,skipped,different item,Lancôme Rénergie H.C.F. Triple Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,86.0,86.0,,100.0,skipped,different item,Lancôme Rénergie H.c.f. Triple Serum Face & Eye Duo,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,285.0,285.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,65.0,65.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Macy's,136.0,170.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Macy's,41.6,52.0,,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Macy's,45.6,57.0,,,skipped,different item,LANCOME Tonique Douceur,2026-12-30T00:07:23+00:00
+2026-12-29,tonique,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Nordstrom,36.0,36.0,0.0,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Nordstrom,60.0,60.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Nordstrom,160.0,160.0,0.0,,skipped,different item,Lancôme Génifique Ultimate Recovery Serum $260 Value at Nordstrom,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Sephora,135.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Ulta Beauty,49.0,49.0,,,skipped,different item,Lancome Tonique Confort Hydrating Toner & Crème Mousse Confort Foaming Cleanser 2 Piece Set,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,tonique,13.5,Nordstrom,62.0,62.0,0.0,,ok,,Lancome Tonique Confort Toner,2026-12-30T00:07:23+00:00
+2026-12-29,tonique,13.5,Sephora,62.0,62.0,0.0,,ok,,Lancome Tonique Confort Toner,2026-12-30T00:06:12+00:00
+2026-12-29,tonique,6.7,Nordstrom,42.0,42.0,0.0,,ok,,Lancome Tonique Confort Toner,2026-12-30T00:07:23+00:00
+2026-12-29,tonique,6.7,Sephora,42.0,42.0,,50.0,ok,,Lancome Tonique Confort Toner,2026-12-30T00:06:12+00:00
+2026-12-29,triple,,Lancome.com,60.0,60.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,73.0,73.0,,100.0,skipped,different item,Rénergie C.R.x. Triple Serum Retinol 20ml,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,64.4,64.4,,100.0,skipped,different item,Lancôme Rénergie H.C.F. Triple Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,86.0,86.0,,100.0,skipped,different item,Lancôme Rénergie H.c.f. Triple Serum Face & Eye Duo,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,285.0,285.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,35.0,35.0,,100.0,skipped,different item,Lancôme Lancome Hydra Zen Cream,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,36.0,36.0,,100.0,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,39.0,39.0,,100.0,skipped,different item,Lancôme Lancome Creme Radiance Cream-to-Foam Cleanser,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,89.0,89.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,48.3,48.3,,100.0,skipped,different item,Lancome Génifique Ultimate Recovery Serum Discovery Set,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,95.9,95.9,,100.0,skipped,different item,Lancôme Lancome Genifique Ultimate Recovery Face Serum & Eye Cream Skincare Gift Set,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,65.0,65.0,,100.0,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,180.0,180.0,0.0,,skipped,different item,Lancome Lift Multi-Action Cream SPF 15,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Lancome.com,86.0,86.0,,100.0,skipped,different item,Lancôme Rénergie H.c.f. Triple Serum Face & Eye Duo,2026-12-29T23:56:48+00:00
+2026-12-29,triple,,Lancome.com,140.0,140.0,0.0,,skipped,different item,Rénergie C.r.x. Triple Serum Retinol 50ml,2026-12-29T23:56:49+00:00
+2026-12-29,triple,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Macy's,136.0,170.0,0.0,,skipped,different item,Lancome Absolue Longevity Soft Cream,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Macy's,41.6,52.0,,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Macy's,108.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Macy's,76.0,95.0,0.0,,skipped,different item,Lancôme Lancome Rénergie H.C.F. Triple Serum Eye,2026-12-29T23:56:48+00:00
+2026-12-29,triple,,Macy's,112.0,140.0,0.0,,skipped,different item,Rénergie C.r.x. Triple Serum Retinol 50ml,2026-12-29T23:56:48+00:00
+2026-12-29,triple,,Macy's,58.4,73.0,0.0,,skipped,different item,Rénergie C.R.x. Triple Serum Retinol 20ml,2026-12-29T23:56:48+00:00
+2026-12-29,triple,,Macy's,164.0,205.0,0.0,,skipped,different item,Lancome 2-Piece Renergie Collagen Cream & H.c.f. Triple Serum Set,2026-12-29T23:56:49+00:00
+2026-12-29,triple,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Nordstrom,36.0,36.0,0.0,,skipped,different item,Lancome Bi Facil Double Action Eye Makeup Remover,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Nordstrom,60.0,60.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Nordstrom,75.0,75.0,0.0,,skipped,different item,Lancôme Hydra Zen Gel Cream Duo,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Nordstrom,160.0,160.0,0.0,,skipped,different item,Lancôme Génifique Ultimate Recovery Serum $260 Value at Nordstrom,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Nordstrom,95.0,95.0,0.0,,skipped,different item,Lancôme Lancome Rénergie H.C.F. Triple Serum Eye,2026-12-29T23:56:49+00:00
+2026-12-29,triple,,Nordstrom,73.0,73.0,0.0,,skipped,different item,Rénergie C.R.x. Triple Serum Retinol 20ml,2026-12-29T23:56:49+00:00
+2026-12-29,triple,,Nordstrom,95.0,95.0,0.0,,skipped,different item,Lancôme Lancome Rénergie H.C.F. Triple Serum Eye,2026-12-30T00:06:45+00:00
+2026-12-29,triple,,Sephora,135.0,135.0,0.0,,skipped,different item,Lancome Genifique Serum Ultimate,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Sephora,95.0,95.0,0.0,,skipped,different item,Lancôme Lancome Rénergie H.C.F. Triple Serum Eye,2026-12-29T23:56:46+00:00
+2026-12-29,triple,,Sephora,140.0,140.0,0.0,,skipped,different item,Rénergie C.r.x. Triple Serum Retinol 50ml,2026-12-29T23:56:46+00:00
+2026-12-29,triple,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Ulta Beauty,49.0,49.0,,,skipped,different item,Lancome Tonique Confort Hydrating Toner & Crème Mousse Confort Foaming Cleanser 2 Piece Set,2026-12-29T23:55:47+00:00
+2026-12-29,triple,,Ulta Beauty,165.0,165.0,0.0,,skipped,different item,Lancôme Lancome Génifique Ultimate Recovery Serum Home & Away Duo,2026-12-29T23:55:47+00:00
+2026-12-29,triple,0.68,Macy's,61.6,77.0,0.0,,ok,,Lancôme Lancome Renergie H.C.F Triple Serum,2026-12-29T23:56:48+00:00
+2026-12-29,triple,0.68,Ulta Beauty,77.0,77.0,,,ok,,Lancôme Lancome Renergie H.C.F Triple Serum,2026-12-30T00:06:45+00:00
+2026-12-29,triple,1.7,Macy's,120.0,150.0,0.0,,ok,,Lancôme Lancome Renergie H.C.F Triple Serum,2026-12-29T23:56:48+00:00
+2026-12-29,triple,1.7,Macy's,120.0,150.0,0.0,,ok,,Lancôme Lancome Renergie H.C.F Triple Serum,2026-12-30T00:06:45+00:00
+2026-12-29,triple,1.7,Sephora,150.0,150.0,0.0,,ok,,Lancôme Lancome Renergie H.C.F Triple Serum,2026-12-29T23:56:46+00:00

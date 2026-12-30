@@ -1,0 +1,1094 @@
+{
+ "updated_at": "2026-12-30T00:20:16+00:00",
+ "currency": "USD",
+ "products": [
+  {
+   "id": "genifique",
+   "name": "Génifique Ultimate Recovery Serum",
+   "sizes": [
+    {
+     "size_oz": 0.67,
+     "regular": 65,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 52.0,
+       "regular": 65.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:44+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Lancome.com",
+       "price": 65.0,
+       "regular": 65.0,
+       "shipping": null,
+       "free_shipping_over": 100.0,
+       "checked_at": "2026-12-29T23:55:47+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Nordstrom",
+       "price": 65.0,
+       "regular": 65.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:45+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Sephora",
+       "price": 65.0,
+       "regular": 65.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:44+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Lancome.com": [
+       [
+        "2026-12-29",
+        65.0
+       ]
+      ],
+      "Macy's": [
+       [
+        "2026-12-29",
+        52.0
+       ]
+      ],
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        65.0
+       ]
+      ],
+      "Sephora": [
+       [
+        "2026-12-29",
+        65.0
+       ]
+      ]
+     }
+    },
+    {
+     "size_oz": 1.0,
+     "regular": 89,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 71.2,
+       "regular": 89.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:44+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Lancome.com",
+       "price": 89.0,
+       "regular": 89.0,
+       "shipping": null,
+       "free_shipping_over": 100.0,
+       "checked_at": "2026-12-29T23:57:37+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Nordstrom",
+       "price": 89.0,
+       "regular": 89.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:45+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Sephora",
+       "price": 89.0,
+       "regular": 89.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:44+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Ulta Beauty",
+       "price": 89.0,
+       "regular": 89.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:44+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Lancome.com": [
+       [
+        "2026-12-29",
+        89.0
+       ]
+      ],
+      "Macy's": [
+       [
+        "2026-12-29",
+        71.2
+       ]
+      ],
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        89.0
+       ]
+      ],
+      "Sephora": [
+       [
+        "2026-12-29",
+        89.0
+       ]
+      ],
+      "Ulta Beauty": [
+       [
+        "2026-12-29",
+        89.0
+       ]
+      ]
+     }
+    },
+    {
+     "size_oz": 1.7,
+     "regular": 135,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 108.0,
+       "regular": 135.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:44+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Nordstrom",
+       "price": 135.0,
+       "regular": 135.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:45+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Sephora",
+       "price": 135.0,
+       "regular": 135.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:44+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Macy's": [
+       [
+        "2026-12-29",
+        108.0
+       ]
+      ],
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        135.0
+       ]
+      ],
+      "Sephora": [
+       [
+        "2026-12-29",
+        135.0
+       ]
+      ]
+     }
+    },
+    {
+     "size_oz": 3.9,
+     "regular": 260,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 208.0,
+       "regular": 260.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:44+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Lancome.com",
+       "price": 260.0,
+       "regular": 260.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:44+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Nordstrom",
+       "price": 260.0,
+       "regular": 260.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:45+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Lancome.com": [
+       [
+        "2026-12-29",
+        260.0
+       ]
+      ],
+      "Macy's": [
+       [
+        "2026-12-29",
+        208.0
+       ]
+      ],
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        260.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "triple",
+   "name": "Rénergie H.C.F. Triple Serum",
+   "sizes": [
+    {
+     "size_oz": 0.68,
+     "regular": 77,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 61.6,
+       "regular": 77.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:48+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Ulta Beauty",
+       "price": 77.0,
+       "regular": 77.0,
+       "shipping": null,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:45+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Macy's": [
+       [
+        "2026-12-29",
+        61.6
+       ]
+      ],
+      "Ulta Beauty": [
+       [
+        "2026-12-29",
+        77.0
+       ]
+      ]
+     }
+    },
+    {
+     "size_oz": 1.7,
+     "regular": 150,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 120.0,
+       "regular": 150.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:45+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Sephora",
+       "price": 150.0,
+       "regular": 150.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:46+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Macy's": [
+       [
+        "2026-12-29",
+        120.0
+       ]
+      ],
+      "Sephora": [
+       [
+        "2026-12-29",
+        150.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lift",
+   "name": "Rénergie Lift Multi-Action Day Cream SPF 15",
+   "sizes": [
+    {
+     "size_oz": 1.7,
+     "regular": 140,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 112.0,
+       "regular": 140.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:52+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Lancome.com",
+       "price": 140.0,
+       "regular": 140.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:53+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Ulta Beauty",
+       "price": 140.0,
+       "regular": 140.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:51+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Lancome.com": [
+       [
+        "2026-12-29",
+        140.0
+       ]
+      ],
+      "Macy's": [
+       [
+        "2026-12-29",
+        112.0
+       ]
+      ],
+      "Ulta Beauty": [
+       [
+        "2026-12-29",
+        140.0
+       ]
+      ]
+     }
+    },
+    {
+     "size_oz": 2.6,
+     "regular": 180,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 144.0,
+       "regular": 180.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:53+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Lancome.com",
+       "price": 180.0,
+       "regular": 180.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:50+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Lancome.com": [
+       [
+        "2026-12-29",
+        180.0
+       ]
+      ],
+      "Macy's": [
+       [
+        "2026-12-29",
+        144.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "absolue",
+   "name": "Absolue Longevity Soft Cream",
+   "sizes": [
+    {
+     "size_oz": 1.0,
+     "regular": 170,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 136.0,
+       "regular": 170.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:55+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Nordstrom",
+       "price": 170.0,
+       "regular": 170.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:56+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Ulta Beauty",
+       "price": 170.0,
+       "regular": 170.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:54+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Macy's": [
+       [
+        "2026-12-29",
+        136.0
+       ]
+      ],
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        170.0
+       ]
+      ],
+      "Ulta Beauty": [
+       [
+        "2026-12-29",
+        170.0
+       ]
+      ]
+     }
+    },
+    {
+     "size_oz": 2.0,
+     "regular": 285,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 228.0,
+       "regular": 285.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:55+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Lancome.com",
+       "price": 285.0,
+       "regular": 285.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:56+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Ulta Beauty",
+       "price": 285.0,
+       "regular": 285.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:54+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Lancome.com": [
+       [
+        "2026-12-29",
+        285.0
+       ]
+      ],
+      "Macy's": [
+       [
+        "2026-12-29",
+        228.0
+       ]
+      ],
+      "Ulta Beauty": [
+       [
+        "2026-12-29",
+        285.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "hydra",
+   "name": "Hydra Zen Gel Cream",
+   "sizes": [
+    {
+     "size_oz": 1.0,
+     "regular": 35,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 28.0,
+       "regular": 35.0,
+       "shipping": null,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:58+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Lancome.com",
+       "price": 35.0,
+       "regular": 35.0,
+       "shipping": null,
+       "free_shipping_over": 100.0,
+       "checked_at": "2026-12-29T23:56:59+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Nordstrom",
+       "price": 35.0,
+       "regular": 35.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:57+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Lancome.com": [
+       [
+        "2026-12-29",
+        35.0
+       ]
+      ],
+      "Macy's": [
+       [
+        "2026-12-29",
+        28.0
+       ]
+      ],
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        35.0
+       ]
+      ]
+     }
+    },
+    {
+     "size_oz": 1.7,
+     "regular": 60,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 48.0,
+       "regular": 60.0,
+       "shipping": null,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:58+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Lancome.com",
+       "price": 60.0,
+       "regular": 60.0,
+       "shipping": null,
+       "free_shipping_over": 100.0,
+       "checked_at": "2026-12-29T23:55:47+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Nordstrom",
+       "price": 60.0,
+       "regular": 60.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:59+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Ulta Beauty",
+       "price": 60.0,
+       "regular": 60.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:04+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Lancome.com": [
+       [
+        "2026-12-29",
+        60.0
+       ]
+      ],
+      "Macy's": [
+       [
+        "2026-12-29",
+        48.0
+       ]
+      ],
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        60.0
+       ]
+      ],
+      "Ulta Beauty": [
+       [
+        "2026-12-29",
+        60.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bifacil",
+   "name": "Bi-Facil Double-Action Eye Makeup Remover",
+   "sizes": [
+    {
+     "size_oz": 4.2,
+     "regular": 36,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 28.8,
+       "regular": 36.0,
+       "shipping": null,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:07+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Sephora",
+       "price": 28.8,
+       "regular": 36.0,
+       "shipping": null,
+       "free_shipping_over": 50.0,
+       "checked_at": "2026-12-30T00:07:21+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Lancome.com",
+       "price": 36.0,
+       "regular": 36.0,
+       "shipping": null,
+       "free_shipping_over": 100.0,
+       "checked_at": "2026-12-29T23:55:47+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Nordstrom",
+       "price": 36.0,
+       "regular": 36.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:16:50+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Ulta Beauty",
+       "price": 36.0,
+       "regular": 36.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:47+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Lancome.com": [
+       [
+        "2026-12-29",
+        36.0
+       ]
+      ],
+      "Macy's": [
+       [
+        "2026-12-29",
+        28.8
+       ]
+      ],
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        36.0
+       ]
+      ],
+      "Sephora": [
+       [
+        "2026-12-29",
+        28.8
+       ]
+      ],
+      "Ulta Beauty": [
+       [
+        "2026-12-29",
+        36.0
+       ]
+      ]
+     }
+    },
+    {
+     "size_oz": 6.7,
+     "regular": 52,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 41.6,
+       "regular": 52.0,
+       "shipping": null,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:07+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Nordstrom",
+       "price": 52.0,
+       "regular": 52.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:16:50+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Sephora",
+       "price": 52.0,
+       "regular": 52.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:07:21+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Ulta Beauty",
+       "price": 52.0,
+       "regular": 52.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:47+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Macy's": [
+       [
+        "2026-12-29",
+        41.6
+       ]
+      ],
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        52.0
+       ]
+      ],
+      "Sephora": [
+       [
+        "2026-12-29",
+        52.0
+       ]
+      ],
+      "Ulta Beauty": [
+       [
+        "2026-12-29",
+        52.0
+       ]
+      ]
+     }
+    },
+    {
+     "size_oz": 13.5,
+     "regular": 75,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 60.0,
+       "regular": 75.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:56:07+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Nordstrom",
+       "price": 75.0,
+       "regular": 75.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:16:50+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Macy's": [
+       [
+        "2026-12-29",
+        60.0
+       ]
+      ],
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        75.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "radiance",
+   "name": "Crème Radiance Cream-to-Foam Cleanser",
+   "sizes": [
+    {
+     "size_oz": 4.2,
+     "regular": 39,
+     "stores": [
+      {
+       "store": "Macy's",
+       "price": 31.2,
+       "regular": 39.0,
+       "shipping": null,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:57:03+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Lancome.com",
+       "price": 39.0,
+       "regular": 39.0,
+       "shipping": null,
+       "free_shipping_over": 100.0,
+       "checked_at": "2026-12-30T00:06:48+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Nordstrom",
+       "price": 39.0,
+       "regular": 39.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:57:04+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Ulta Beauty",
+       "price": 39.0,
+       "regular": 39.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-29T23:57:02+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Lancome.com": [
+       [
+        "2026-12-29",
+        39.0
+       ]
+      ],
+      "Macy's": [
+       [
+        "2026-12-29",
+        31.2
+       ]
+      ],
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        39.0
+       ]
+      ],
+      "Ulta Beauty": [
+       [
+        "2026-12-29",
+        39.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tonique",
+   "name": "Tonique Confort Hydrating Toner",
+   "sizes": [
+    {
+     "size_oz": 6.7,
+     "regular": 42,
+     "stores": [
+      {
+       "store": "Nordstrom",
+       "price": 42.0,
+       "regular": 42.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:07:23+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Sephora",
+       "price": 42.0,
+       "regular": 42.0,
+       "shipping": null,
+       "free_shipping_over": 50.0,
+       "checked_at": "2026-12-30T00:06:12+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        42.0
+       ]
+      ],
+      "Sephora": [
+       [
+        "2026-12-29",
+        42.0
+       ]
+      ]
+     }
+    },
+    {
+     "size_oz": 13.5,
+     "regular": 62,
+     "stores": [
+      {
+       "store": "Nordstrom",
+       "price": 62.0,
+       "regular": 62.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:07:23+00:00",
+       "stale": false,
+       "url": null
+      },
+      {
+       "store": "Sephora",
+       "price": 62.0,
+       "regular": 62.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-30T00:06:12+00:00",
+       "stale": false,
+       "url": null
+      }
+     ],
+     "history": {
+      "Nordstrom": [
+       [
+        "2026-12-29",
+        62.0
+       ]
+      ],
+      "Sephora": [
+       [
+        "2026-12-29",
+        62.0
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Skincare price tracker</title>
+<link rel="icon" href="img/genifique.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+body{margin:0;background:#fff}
+*{box-sizing:border-box;min-width:0}
+a{color:#a30f55}a:hover{color:#6f0838}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #006c80;outline-offset:2px}
+.card:hover .pic{background:#f8c6d9}
+.scrub{opacity:0;cursor:ew-resize}
+.scrub:focus-visible+.cursor{outline:3px solid #006c80}
+@media (max-width:640px){.grid{gap:28px 14px!important}}
+</style>
+</head>
+<body>
+<div id="app"><p style="padding: 32px; font: 18px system-ui">Loading prices…</p></div>
+<script src="preact-htm.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.tmp
+last_search.json
+find_results.json
+site/prices.json
