@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T00:12:32+00:00",
+ "updated_at": "2026-12-31T20:54:43+00:00",
  "currency": "USD",
  "products": [
   {
@@ -16,7 +16,7 @@
        "regular": 65.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:53:19+00:00",
+       "checked_at": "2026-12-31T20:34:35+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Macy%27s&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:71600855687878139,catalogid:12101349337465257504,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -26,9 +26,9 @@
        "regular": 65.0,
        "shipping": null,
        "free_shipping_over": 100.0,
-       "checked_at": "2026-12-29T23:55:47+00:00",
+       "checked_at": "2026-12-31T20:34:35+00:00",
        "stale": false,
-       "url": null
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Nordstrom&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:71600855687878139,catalogid:12101349337465257504,pvo:3,pvt:hg&hl=en&gl=US"
       },
       {
        "store": "Nordstrom",
@@ -56,6 +56,10 @@
        [
         "2026-12-29",
         65.0
+       ],
+       [
+        "2026-12-31",
+        65.0
        ]
       ],
       "Macy's": [
@@ -65,6 +69,10 @@
        ],
        [
         "2026-12-30",
+        52.0
+       ],
+       [
+        "2026-12-31",
         52.0
        ]
       ],
@@ -100,7 +108,7 @@
        "regular": 89.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:53:19+00:00",
+       "checked_at": "2026-12-31T20:34:35+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Macy%27s&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:71600855687878139,catalogid:12101349337465257504,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -110,7 +118,7 @@
        "regular": 89.0,
        "shipping": null,
        "free_shipping_over": 100.0,
-       "checked_at": "2026-12-31T00:03:05+00:00",
+       "checked_at": "2026-12-31T20:44:22+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Lancome.com&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:71600855687878139,catalogid:12101349337465257504,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -120,9 +128,9 @@
        "regular": 89.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T00:06:45+00:00",
+       "checked_at": "2026-12-31T20:34:35+00:00",
        "stale": false,
-       "url": null
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Nordstrom&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:71600855687878139,catalogid:12101349337465257504,pvo:3,pvt:hg&hl=en&gl=US"
       },
       {
        "store": "Sephora",
@@ -130,7 +138,7 @@
        "regular": 89.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:42:54+00:00",
+       "checked_at": "2026-12-31T20:34:34+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Sephora&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:7395843622475534872,catalogid:8049831835989966454,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -140,9 +148,9 @@
        "regular": 89.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:53:18+00:00",
+       "checked_at": "2026-12-31T20:34:34+00:00",
        "stale": false,
-       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Ulta&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:7395843622475534872,catalogid:8049831835989966454,pvo:3,pvt:hg&hl=en&gl=US"
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Ulta&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:13046980172603583495,catalogid:6259135885911585064,pvo:3,pvt:hg&hl=en&gl=US"
       }
      ],
      "history": {
@@ -154,6 +162,10 @@
        [
         "2026-12-30",
         89.0
+       ],
+       [
+        "2026-12-31",
+        89.0
        ]
       ],
       "Macy's": [
@@ -164,11 +176,19 @@
        [
         "2026-12-30",
         71.2
+       ],
+       [
+        "2026-12-31",
+        71.2
        ]
       ],
       "Nordstrom": [
        [
         "2026-12-29",
+        89.0
+       ],
+       [
+        "2026-12-31",
         89.0
        ]
       ],
@@ -180,6 +200,10 @@
        [
         "2026-12-30",
         89.0
+       ],
+       [
+        "2026-12-31",
+        89.0
        ]
       ],
       "Ulta Beauty": [
@@ -189,6 +213,10 @@
        ],
        [
         "2026-12-30",
+        89.0
+       ],
+       [
+        "2026-12-31",
         89.0
        ]
       ]
@@ -204,7 +232,7 @@
        "regular": 135.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:53:19+00:00",
+       "checked_at": "2026-12-31T20:34:35+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Macy%27s&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:71600855687878139,catalogid:12101349337465257504,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -214,7 +242,7 @@
        "regular": 135.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:52:37+00:00",
+       "checked_at": "2026-12-31T20:34:35+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Nordstrom&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:71600855687878139,catalogid:12101349337465257504,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -224,7 +252,7 @@
        "regular": 135.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:42:54+00:00",
+       "checked_at": "2026-12-31T20:34:34+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Sephora&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:7395843622475534872,catalogid:8049831835989966454,pvo:3,pvt:hg&hl=en&gl=US"
       }
@@ -238,6 +266,10 @@
        [
         "2026-12-30",
         108.0
+       ],
+       [
+        "2026-12-31",
+        108.0
        ]
       ],
       "Nordstrom": [
@@ -248,6 +280,10 @@
        [
         "2026-12-30",
         135.0
+       ],
+       [
+        "2026-12-31",
+        135.0
        ]
       ],
       "Sephora": [
@@ -257,6 +293,10 @@
        ],
        [
         "2026-12-30",
+        135.0
+       ],
+       [
+        "2026-12-31",
         135.0
        ]
       ]
@@ -272,7 +312,7 @@
        "regular": 260.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:53:19+00:00",
+       "checked_at": "2026-12-31T20:34:35+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Macy%27s&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:71600855687878139,catalogid:12101349337465257504,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -282,7 +322,7 @@
        "regular": 260.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-31T00:03:05+00:00",
+       "checked_at": "2026-12-31T20:44:22+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Lancome.com&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:71600855687878139,catalogid:12101349337465257504,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -292,9 +332,19 @@
        "regular": 260.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:52:37+00:00",
+       "checked_at": "2026-12-31T20:34:35+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Nordstrom&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:71600855687878139,catalogid:12101349337465257504,pvo:3,pvt:hg&hl=en&gl=US"
+      },
+      {
+       "store": "Sephora",
+       "price": 260.0,
+       "regular": 260.0,
+       "shipping": 0.0,
+       "free_shipping_over": null,
+       "checked_at": "2026-12-31T20:34:34+00:00",
+       "stale": false,
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+G%C3%A9nifique+Ultimate+Recovery+Serum+Sephora&prds=gpcid:16720768123894483509,rds:PC_16720768123894483509%7CPROD_PC_16720768123894483509,headlineOfferDocid:7395843622475534872,catalogid:8049831835989966454,pvo:3,pvt:hg&hl=en&gl=US"
       }
      ],
      "history": {
@@ -306,6 +356,10 @@
        [
         "2026-12-30",
         260.0
+       ],
+       [
+        "2026-12-31",
+        260.0
        ]
       ],
       "Macy's": [
@@ -316,6 +370,10 @@
        [
         "2026-12-30",
         208.0
+       ],
+       [
+        "2026-12-31",
+        208.0
        ]
       ],
       "Nordstrom": [
@@ -325,6 +383,16 @@
        ],
        [
         "2026-12-30",
+        260.0
+       ],
+       [
+        "2026-12-31",
+        260.0
+       ]
+      ],
+      "Sephora": [
+       [
+        "2026-12-31",
         260.0
        ]
       ]
@@ -346,7 +414,7 @@
        "regular": 77.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-31T00:02:29+00:00",
+       "checked_at": "2026-12-31T20:34:38+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+R%C3%A9nergie+H.C.F.+Triple+Serum+Macy%27s&prds=gpcid:1530165692301226286,rds:PC_1530165692301226286%7CPROD_PC_1530165692301226286,headlineOfferDocid:17437976262501240005,catalogid:17481468921548249102,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -356,7 +424,7 @@
        "regular": 77.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:42:58+00:00",
+       "checked_at": "2026-12-31T20:34:37+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+R%C3%A9nergie+H.C.F.+Triple+Serum+Ulta&prds=gpcid:1530165692301226286,rds:PC_1530165692301226286%7CPROD_PC_1530165692301226286,headlineOfferDocid:17437976262501240005,catalogid:17481468921548249102,pvo:3,pvt:hg&hl=en&gl=US"
       }
@@ -370,6 +438,10 @@
        [
         "2026-12-30",
         61.6
+       ],
+       [
+        "2026-12-31",
+        61.6
        ]
       ],
       "Ulta Beauty": [
@@ -379,6 +451,10 @@
        ],
        [
         "2026-12-30",
+        77.0
+       ],
+       [
+        "2026-12-31",
         77.0
        ]
       ]
@@ -414,7 +490,7 @@
        "regular": 150.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:42:58+00:00",
+       "checked_at": "2026-12-31T20:34:37+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+R%C3%A9nergie+H.C.F.+Triple+Serum+Ulta&prds=gpcid:1530165692301226286,rds:PC_1530165692301226286%7CPROD_PC_1530165692301226286,headlineOfferDocid:17437976262501240005,catalogid:17481468921548249102,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -424,7 +500,7 @@
        "regular": 150.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:43:50+00:00",
+       "checked_at": "2026-12-31T20:34:38+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+R%C3%A9nergie+H.C.F.+Triple+Serum+Nordstrom&prds=gpcid:1530165692301226286,rds:PC_1530165692301226286%7CPROD_PC_1530165692301226286,headlineOfferDocid:18133981161934049008,catalogid:7461999761632367728,pvo:3,pvt:hg&hl=en&gl=US"
       }
@@ -450,11 +526,19 @@
        [
         "2026-12-30",
         150.0
+       ],
+       [
+        "2026-12-31",
+        150.0
        ]
       ],
       "Nordstrom": [
        [
         "2026-12-30",
+        150.0
+       ],
+       [
+        "2026-12-31",
         150.0
        ]
       ]
@@ -486,9 +570,9 @@
        "regular": 140.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:42:59+00:00",
+       "checked_at": "2026-12-31T20:35:22+00:00",
        "stale": false,
-       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+R%C3%A9nergie+Lift+Multi-Action+Day+Cream+SPF+15+Lancome.com&prds=gpcid:6718423817526665631,rds:PC_6718423817526665631%7CPROD_PC_6718423817526665631,headlineOfferDocid:1484128382593758196,catalogid:5389982211679719068,pvo:3,pvt:hg&hl=en&gl=US"
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+R%C3%A9nergie+Lift+Multi-Action+Day+Cream+SPF+15+Lancome.com&prds=gpcid:13498818612260149979,rds:PC_13498818612260149979%7CPROD_PC_13498818612260149979,headlineOfferDocid:1484128382593758196,catalogid:5389982211679719068,pvo:3,pvt:hg&hl=en&gl=US"
       },
       {
        "store": "Ulta Beauty",
@@ -519,6 +603,10 @@
        ],
        [
         "2026-12-30",
+        140.0
+       ],
+       [
+        "2026-12-31",
         140.0
        ]
       ],
@@ -560,9 +648,9 @@
        "regular": 180.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:43:02+00:00",
+       "checked_at": "2026-12-31T20:35:22+00:00",
        "stale": false,
-       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+R%C3%A9nergie+Lift+Multi-Action+Day+Cream+SPF+15+Macy%27s&prds=gpcid:6718423817526665631,rds:PC_6718423817526665631%7CPROD_PC_6718423817526665631,headlineOfferDocid:1484128382593758196,catalogid:5389982211679719068,pvo:3,pvt:hg&hl=en&gl=US"
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+R%C3%A9nergie+Lift+Multi-Action+Day+Cream+SPF+15+Lancome.com&prds=gpcid:13498818612260149979,rds:PC_13498818612260149979%7CPROD_PC_13498818612260149979,headlineOfferDocid:1484128382593758196,catalogid:5389982211679719068,pvo:3,pvt:hg&hl=en&gl=US"
       },
       {
        "store": "Lancome.com",
@@ -570,9 +658,9 @@
        "regular": 180.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:42:59+00:00",
+       "checked_at": "2026-12-31T20:35:22+00:00",
        "stale": false,
-       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+R%C3%A9nergie+Lift+Multi-Action+Day+Cream+SPF+15+Lancome.com&prds=gpcid:6718423817526665631,rds:PC_6718423817526665631%7CPROD_PC_6718423817526665631,headlineOfferDocid:1484128382593758196,catalogid:5389982211679719068,pvo:3,pvt:hg&hl=en&gl=US"
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+R%C3%A9nergie+Lift+Multi-Action+Day+Cream+SPF+15+Ulta&prds=gpcid:13498818612260149979,rds:PC_13498818612260149979%7CPROD_PC_13498818612260149979,headlineOfferDocid:1484128382593758196,catalogid:5389982211679719068,pvo:3,pvt:hg&hl=en&gl=US"
       }
      ],
      "history": {
@@ -584,6 +672,10 @@
        [
         "2026-12-30",
         180.0
+       ],
+       [
+        "2026-12-31",
+        180.0
        ]
       ],
       "Macy's": [
@@ -593,6 +685,10 @@
        ],
        [
         "2026-12-30",
+        144.0
+       ],
+       [
+        "2026-12-31",
         144.0
        ]
       ]
@@ -614,7 +710,7 @@
        "regular": 170.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:43:06+00:00",
+       "checked_at": "2026-12-31T20:34:42+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Absolue+Longevity+Soft+Cream+Macy%27s&prds=gpcid:9886360448830671088,rds:PC_9886360448830671088%7CPROD_PC_9886360448830671088,headlineOfferDocid:3956658322806739326,catalogid:14316675111043196216,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -624,7 +720,7 @@
        "regular": 170.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:53:22+00:00",
+       "checked_at": "2026-12-31T20:33:55+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Absolue+Longevity+Soft+Cream+Nordstrom&prds=gpcid:9886360448830671088,rds:PC_9886360448830671088%7CPROD_PC_9886360448830671088,headlineOfferDocid:17270479221919973934,catalogid:4568471602408383646,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -634,7 +730,7 @@
        "regular": 170.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-31T00:02:30+00:00",
+       "checked_at": "2026-12-31T20:34:41+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Absolue+Longevity+Soft+Cream+Ulta&prds=gpcid:9886360448830671088,rds:PC_9886360448830671088%7CPROD_PC_9886360448830671088,headlineOfferDocid:17270479221919973934,catalogid:4568471602408383646,pvo:3,pvt:hg&hl=en&gl=US"
       }
@@ -648,6 +744,10 @@
        [
         "2026-12-30",
         136.0
+       ],
+       [
+        "2026-12-31",
+        136.0
        ]
       ],
       "Nordstrom": [
@@ -658,6 +758,10 @@
        [
         "2026-12-30",
         170.0
+       ],
+       [
+        "2026-12-31",
+        170.0
        ]
       ],
       "Ulta Beauty": [
@@ -667,6 +771,10 @@
        ],
        [
         "2026-12-30",
+        170.0
+       ],
+       [
+        "2026-12-31",
         170.0
        ]
       ]
@@ -682,7 +790,7 @@
        "regular": 285.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:43:06+00:00",
+       "checked_at": "2026-12-31T20:34:42+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Absolue+Longevity+Soft+Cream+Macy%27s&prds=gpcid:9886360448830671088,rds:PC_9886360448830671088%7CPROD_PC_9886360448830671088,headlineOfferDocid:3956658322806739326,catalogid:14316675111043196216,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -692,7 +800,7 @@
        "regular": 285.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:53:22+00:00",
+       "checked_at": "2026-12-31T20:33:55+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Absolue+Longevity+Soft+Cream+Nordstrom&prds=gpcid:9886360448830671088,rds:PC_9886360448830671088%7CPROD_PC_9886360448830671088,headlineOfferDocid:17270479221919973934,catalogid:4568471602408383646,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -702,7 +810,7 @@
        "regular": 285.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-31T00:02:30+00:00",
+       "checked_at": "2026-12-31T20:34:41+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Absolue+Longevity+Soft+Cream+Ulta&prds=gpcid:9886360448830671088,rds:PC_9886360448830671088%7CPROD_PC_9886360448830671088,headlineOfferDocid:17270479221919973934,catalogid:4568471602408383646,pvo:3,pvt:hg&hl=en&gl=US"
       }
@@ -716,6 +824,10 @@
        [
         "2026-12-30",
         285.0
+       ],
+       [
+        "2026-12-31",
+        285.0
        ]
       ],
       "Macy's": [
@@ -726,6 +838,10 @@
        [
         "2026-12-30",
         228.0
+       ],
+       [
+        "2026-12-31",
+        228.0
        ]
       ],
       "Ulta Beauty": [
@@ -735,6 +851,10 @@
        ],
        [
         "2026-12-30",
+        285.0
+       ],
+       [
+        "2026-12-31",
         285.0
        ]
       ]
@@ -756,7 +876,7 @@
        "regular": 35.0,
        "shipping": null,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:53:24+00:00",
+       "checked_at": "2026-12-31T20:35:24+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Hydra+Zen+Gel+Cream+Macy%27s&prds=gpcid:6814874282409698630,rds:PC_6814874282409698630%7CPROD_PC_6814874282409698630,headlineOfferDocid:1650907294922181147,catalogid:3048622053365699430,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -766,7 +886,7 @@
        "regular": 35.0,
        "shipping": null,
        "free_shipping_over": 100.0,
-       "checked_at": "2026-12-31T00:03:41+00:00",
+       "checked_at": "2026-12-31T20:54:42+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Hydra+Zen+Gel+Cream+Lancome.com&prds=gpcid:6814874282409698630,rds:PC_6814874282409698630%7CPROD_PC_6814874282409698630,headlineOfferDocid:11584543244866491053,catalogid:8476565268803315055,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -790,6 +910,10 @@
        [
         "2026-12-30",
         35.0
+       ],
+       [
+        "2026-12-31",
+        35.0
        ]
       ],
       "Macy's": [
@@ -799,6 +923,10 @@
        ],
        [
         "2026-12-30",
+        28.0
+       ],
+       [
+        "2026-12-31",
         28.0
        ]
       ],
@@ -824,7 +952,7 @@
        "regular": 60.0,
        "shipping": null,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:53:24+00:00",
+       "checked_at": "2026-12-31T20:35:24+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Hydra+Zen+Gel+Cream+Macy%27s&prds=gpcid:6814874282409698630,rds:PC_6814874282409698630%7CPROD_PC_6814874282409698630,headlineOfferDocid:1650907294922181147,catalogid:3048622053365699430,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -834,7 +962,7 @@
        "regular": 60.0,
        "shipping": null,
        "free_shipping_over": 100.0,
-       "checked_at": "2026-12-31T00:03:41+00:00",
+       "checked_at": "2026-12-31T20:54:42+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Hydra+Zen+Gel+Cream+Lancome.com&prds=gpcid:6814874282409698630,rds:PC_6814874282409698630%7CPROD_PC_6814874282409698630,headlineOfferDocid:11584543244866491053,catalogid:8476565268803315055,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -844,9 +972,9 @@
        "regular": 60.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:43:07+00:00",
+       "checked_at": "2026-12-31T20:35:26+00:00",
        "stale": false,
-       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Hydra+Zen+Gel+Cream+Sephora&prds=gpcid:6814874282409698630,rds:PC_6814874282409698630%7CPROD_PC_6814874282409698630,headlineOfferDocid:11584543244866491053,catalogid:8476565268803315055,pvo:3,pvt:hg&hl=en&gl=US"
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Hydra+Zen+Gel+Cream+Nordstrom&prds=gpcid:6814874282409698630,rds:PC_6814874282409698630%7CPROD_PC_6814874282409698630,headlineOfferDocid:11584543244866491053,catalogid:8476565268803315055,pvo:3,pvt:hg&hl=en&gl=US"
       },
       {
        "store": "Ulta Beauty",
@@ -854,7 +982,7 @@
        "regular": 60.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:52:42+00:00",
+       "checked_at": "2026-12-31T20:34:43+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Hydra+Zen+Gel+Cream+Ulta&prds=gpcid:6814874282409698630,rds:PC_6814874282409698630%7CPROD_PC_6814874282409698630,headlineOfferDocid:11584543244866491053,catalogid:8476565268803315055,pvo:3,pvt:hg&hl=en&gl=US"
       }
@@ -868,6 +996,10 @@
        [
         "2026-12-30",
         60.0
+       ],
+       [
+        "2026-12-31",
+        60.0
        ]
       ],
       "Macy's": [
@@ -877,6 +1009,10 @@
        ],
        [
         "2026-12-30",
+        48.0
+       ],
+       [
+        "2026-12-31",
         48.0
        ]
       ],
@@ -888,6 +1024,10 @@
        [
         "2026-12-30",
         60.0
+       ],
+       [
+        "2026-12-31",
+        60.0
        ]
       ],
       "Ulta Beauty": [
@@ -897,6 +1037,10 @@
        ],
        [
         "2026-12-30",
+        60.0
+       ],
+       [
+        "2026-12-31",
         60.0
        ]
       ]
@@ -918,9 +1062,19 @@
        "regular": 36.0,
        "shipping": null,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:43:11+00:00",
+       "checked_at": "2026-12-31T20:43:50+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Bi-Facil+Double-Action+Eye+Makeup+Remover+Macy%27s&prds=gpcid:8005682907868943762,rds:PC_8005682907868943762%7CPROD_PC_8005682907868943762,headlineOfferDocid:1768194578038118505,catalogid:16955367267359492404,pvo:3,pvt:hg&hl=en&gl=US"
+      },
+      {
+       "store": "Sephora",
+       "price": 28.8,
+       "regular": 36.0,
+       "shipping": null,
+       "free_shipping_over": 50.0,
+       "checked_at": "2026-12-31T20:34:45+00:00",
+       "stale": false,
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Bi-Facil+Double-Action+Eye+Makeup+Remover+Sephora&prds=gpcid:8005682907868943762,rds:PC_8005682907868943762%7CPROD_PC_8005682907868943762,headlineOfferDocid:17259738781033256737,catalogid:17426057544704872437,pvo:3,pvt:hg&hl=en&gl=US"
       },
       {
        "store": "Lancome.com",
@@ -938,19 +1092,9 @@
        "regular": 36.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-31T00:03:09+00:00",
+       "checked_at": "2026-12-31T20:33:58+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Bi-Facil+Double-Action+Eye+Makeup+Remover+Nordstrom&prds=gpcid:8005682907868943762,rds:PC_8005682907868943762%7CPROD_PC_8005682907868943762,headlineOfferDocid:1964942773497892038,catalogid:6861851482635344860,pvo:3,pvt:hg&hl=en&gl=US"
-      },
-      {
-       "store": "Sephora",
-       "price": 36.0,
-       "regular": 36.0,
-       "shipping": null,
-       "free_shipping_over": 50.0,
-       "checked_at": "2026-12-31T00:12:31+00:00",
-       "stale": false,
-       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Bi-Facil+Double-Action+Eye+Makeup+Remover+Sephora&prds=gpcid:8005682907868943762,rds:PC_8005682907868943762%7CPROD_PC_8005682907868943762,headlineOfferDocid:17259738781033256737,catalogid:17426057544704872437,pvo:3,pvt:hg&hl=en&gl=US"
       },
       {
        "store": "Ulta Beauty",
@@ -958,7 +1102,7 @@
        "regular": 36.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:42:16+00:00",
+       "checked_at": "2026-12-31T20:34:46+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Bi-Facil+Double-Action+Eye+Makeup+Remover+Ulta&prds=gpcid:8005682907868943762,rds:PC_8005682907868943762%7CPROD_PC_8005682907868943762,headlineOfferDocid:17259738781033256737,catalogid:17426057544704872437,pvo:3,pvt:hg&hl=en&gl=US"
       }
@@ -978,6 +1122,10 @@
        [
         "2026-12-30",
         28.8
+       ],
+       [
+        "2026-12-31",
+        28.8
        ]
       ],
       "Nordstrom": [
@@ -987,6 +1135,10 @@
        ],
        [
         "2026-12-30",
+        36.0
+       ],
+       [
+        "2026-12-31",
         36.0
        ]
       ],
@@ -998,6 +1150,10 @@
        [
         "2026-12-30",
         36.0
+       ],
+       [
+        "2026-12-31",
+        28.8
        ]
       ],
       "Ulta Beauty": [
@@ -1007,6 +1163,10 @@
        ],
        [
         "2026-12-30",
+        36.0
+       ],
+       [
+        "2026-12-31",
         36.0
        ]
       ]
@@ -1022,7 +1182,7 @@
        "regular": 52.0,
        "shipping": null,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:43:11+00:00",
+       "checked_at": "2026-12-31T20:43:50+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Bi-Facil+Double-Action+Eye+Makeup+Remover+Macy%27s&prds=gpcid:8005682907868943762,rds:PC_8005682907868943762%7CPROD_PC_8005682907868943762,headlineOfferDocid:1768194578038118505,catalogid:16955367267359492404,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -1032,7 +1192,7 @@
        "regular": 52.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-31T00:03:09+00:00",
+       "checked_at": "2026-12-31T20:33:58+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Bi-Facil+Double-Action+Eye+Makeup+Remover+Nordstrom&prds=gpcid:8005682907868943762,rds:PC_8005682907868943762%7CPROD_PC_8005682907868943762,headlineOfferDocid:1964942773497892038,catalogid:6861851482635344860,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -1042,7 +1202,7 @@
        "regular": 52.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-31T00:12:31+00:00",
+       "checked_at": "2026-12-31T20:34:45+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Bi-Facil+Double-Action+Eye+Makeup+Remover+Sephora&prds=gpcid:8005682907868943762,rds:PC_8005682907868943762%7CPROD_PC_8005682907868943762,headlineOfferDocid:17259738781033256737,catalogid:17426057544704872437,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -1052,7 +1212,7 @@
        "regular": 52.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:42:16+00:00",
+       "checked_at": "2026-12-31T20:34:46+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Bi-Facil+Double-Action+Eye+Makeup+Remover+Ulta&prds=gpcid:8005682907868943762,rds:PC_8005682907868943762%7CPROD_PC_8005682907868943762,headlineOfferDocid:17259738781033256737,catalogid:17426057544704872437,pvo:3,pvt:hg&hl=en&gl=US"
       }
@@ -1066,6 +1226,10 @@
        [
         "2026-12-30",
         41.6
+       ],
+       [
+        "2026-12-31",
+        41.6
        ]
       ],
       "Nordstrom": [
@@ -1075,6 +1239,10 @@
        ],
        [
         "2026-12-30",
+        52.0
+       ],
+       [
+        "2026-12-31",
         52.0
        ]
       ],
@@ -1086,6 +1254,10 @@
        [
         "2026-12-30",
         52.0
+       ],
+       [
+        "2026-12-31",
+        52.0
        ]
       ],
       "Ulta Beauty": [
@@ -1095,6 +1267,10 @@
        ],
        [
         "2026-12-30",
+        52.0
+       ],
+       [
+        "2026-12-31",
         52.0
        ]
       ]
@@ -1110,7 +1286,7 @@
        "regular": 75.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:43:11+00:00",
+       "checked_at": "2026-12-31T20:43:50+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Bi-Facil+Double-Action+Eye+Makeup+Remover+Macy%27s&prds=gpcid:8005682907868943762,rds:PC_8005682907868943762%7CPROD_PC_8005682907868943762,headlineOfferDocid:1768194578038118505,catalogid:16955367267359492404,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -1120,7 +1296,7 @@
        "regular": 75.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-31T00:03:09+00:00",
+       "checked_at": "2026-12-31T20:33:58+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Bi-Facil+Double-Action+Eye+Makeup+Remover+Nordstrom&prds=gpcid:8005682907868943762,rds:PC_8005682907868943762%7CPROD_PC_8005682907868943762,headlineOfferDocid:1964942773497892038,catalogid:6861851482635344860,pvo:3,pvt:hg&hl=en&gl=US"
       }
@@ -1134,6 +1310,10 @@
        [
         "2026-12-30",
         60.0
+       ],
+       [
+        "2026-12-31",
+        60.0
        ]
       ],
       "Nordstrom": [
@@ -1143,6 +1323,10 @@
        ],
        [
         "2026-12-30",
+        75.0
+       ],
+       [
+        "2026-12-31",
         75.0
        ]
       ]
@@ -1164,9 +1348,9 @@
        "regular": 39.0,
        "shipping": null,
        "free_shipping_over": null,
-       "checked_at": "2026-12-29T23:57:03+00:00",
+       "checked_at": "2026-12-31T20:35:28+00:00",
        "stale": false,
-       "url": null
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Cr%C3%A8me+Radiance+Cream-to-Foam+Cleanser+Macy%27s&prds=gpcid:873128953108440901,rds:PC_873128953108440901%7CPROD_PC_873128953108440901,headlineOfferDocid:18242355850433225434,catalogid:15855491959895412938,pvo:3,pvt:hg&hl=en&gl=US"
       },
       {
        "store": "Lancome.com",
@@ -1174,7 +1358,7 @@
        "regular": 39.0,
        "shipping": null,
        "free_shipping_over": 100.0,
-       "checked_at": "2026-12-30T23:43:12+00:00",
+       "checked_at": "2026-12-31T20:44:56+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Cr%C3%A8me+Radiance+Cream-to-Foam+Cleanser+Lancome.com&prds=gpcid:873128953108440901,rds:PC_873128953108440901%7CPROD_PC_873128953108440901,headlineOfferDocid:18242355850433225434,catalogid:15855491959895412938,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -1184,7 +1368,7 @@
        "regular": 39.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:43:14+00:00",
+       "checked_at": "2026-12-31T20:34:01+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Cr%C3%A8me+Radiance+Cream-to-Foam+Cleanser+Nordstrom&prds=gpcid:873128953108440901,rds:PC_873128953108440901%7CPROD_PC_873128953108440901,headlineOfferDocid:18242355850433225434,catalogid:15855491959895412938,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -1194,7 +1378,7 @@
        "regular": 39.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:43:13+00:00",
+       "checked_at": "2026-12-31T20:34:48+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Cr%C3%A8me+Radiance+Cream-to-Foam+Cleanser+Ulta&prds=gpcid:873128953108440901,rds:PC_873128953108440901%7CPROD_PC_873128953108440901,headlineOfferDocid:18242355850433225434,catalogid:15855491959895412938,pvo:3,pvt:hg&hl=en&gl=US"
       }
@@ -1208,11 +1392,19 @@
        [
         "2026-12-30",
         39.0
+       ],
+       [
+        "2026-12-31",
+        39.0
        ]
       ],
       "Macy's": [
        [
         "2026-12-29",
+        31.2
+       ],
+       [
+        "2026-12-31",
         31.2
        ]
       ],
@@ -1224,6 +1416,10 @@
        [
         "2026-12-30",
         39.0
+       ],
+       [
+        "2026-12-31",
+        39.0
        ]
       ],
       "Ulta Beauty": [
@@ -1233,6 +1429,10 @@
        ],
        [
         "2026-12-30",
+        39.0
+       ],
+       [
+        "2026-12-31",
         39.0
        ]
       ]
@@ -1254,7 +1454,7 @@
        "regular": 42.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T23:52:05+00:00",
+       "checked_at": "2026-12-31T20:44:25+00:00",
        "stale": false,
        "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Tonique+Confort+Hydrating+Toner+Nordstrom&prds=gpcid:13392782931007709655,rds:PC_13392782931007709655%7CPROD_PC_13392782931007709655,headlineOfferDocid:14316705842758601780,catalogid:7589421804748203700,pvo:3,pvt:hg&hl=en&gl=US"
       },
@@ -1264,9 +1464,9 @@
        "regular": 42.0,
        "shipping": null,
        "free_shipping_over": 50.0,
-       "checked_at": "2026-12-31T00:02:34+00:00",
+       "checked_at": "2026-12-31T20:34:49+00:00",
        "stale": false,
-       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Tonique+Confort+Hydrating+Toner+Sephora&prds=gpcid:13392782931007709655,rds:PC_13392782931007709655%7CPROD_PC_13392782931007709655,headlineOfferDocid:5637042007421120038,catalogid:14112706720830520891,pvo:3,pvt:hg&hl=en&gl=US"
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Tonique+Confort+Hydrating+Toner+Sephora&prds=gpcid:13392782931007709655,rds:PC_13392782931007709655%7CPROD_PC_13392782931007709655,headlineOfferDocid:14316705842758601780,catalogid:7589421804748203700,pvo:3,pvt:hg&hl=en&gl=US"
       }
      ],
      "history": {
@@ -1278,6 +1478,10 @@
        [
         "2026-12-30",
         42.0
+       ],
+       [
+        "2026-12-31",
+        42.0
        ]
       ],
       "Sephora": [
@@ -1287,6 +1491,10 @@
        ],
        [
         "2026-12-30",
+        42.0
+       ],
+       [
+        "2026-12-31",
         42.0
        ]
       ]
@@ -1312,9 +1520,9 @@
        "regular": 62.0,
        "shipping": 0.0,
        "free_shipping_over": null,
-       "checked_at": "2026-12-30T00:06:12+00:00",
+       "checked_at": "2026-12-31T20:44:25+00:00",
        "stale": false,
-       "url": null
+       "url": "https://google.com/search?ibp=oshop&q=Lanc%C3%B4me+Tonique+Confort+Hydrating+Toner+Nordstrom&prds=gpcid:13392782931007709655,rds:PC_13392782931007709655%7CPROD_PC_13392782931007709655,headlineOfferDocid:14316705842758601780,catalogid:7589421804748203700,pvo:3,pvt:hg&hl=en&gl=US"
       }
      ],
      "history": {
@@ -1331,6 +1539,10 @@
       "Sephora": [
        [
         "2026-12-29",
+        62.0
+       ],
+       [
+        "2026-12-31",
         62.0
        ]
       ]
